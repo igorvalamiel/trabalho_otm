@@ -1,0 +1,19 @@
+VERIFICAR:
+    1 - Testar código com frases de exemplo
+    2 - Fontes das referencias
+
+
+
+ADICIONAR NA DISCUÇÃO:
+    - Decisão para as variações de palavras:
+        Padrão: minúsculo, sem acento, forma única por palavra.
+        Conjunções e preposições são excluídas
+        Sistema não identifica sinônimos
+    - TF-IDF:
+        “Nega outros sintomas”: indica “0” para todos os sintomas não citados
+        Sintomas são levados em conta: “secreção nasal” == “coriza”
+    - Produzindo matriz “máscara”
+        Essa matriz irá representar quais células da tabela estão com valores válidos (0 ou 1)
+    - em dados reais, um sintoma muito raro ou que só aparece como presente faz o $b$ crescer sem limite,
+        e penalizar o $b$ ou ter mais dados são as saídas. Nesse caso, a convexidade do problema continua valendo,
+        o que falha é a existência do mínimo.
