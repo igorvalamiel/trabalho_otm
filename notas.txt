@@ -1,6 +1,8 @@
 VERIFICAR:
     1 - Testar código com frases de exemplo
     2 - Fontes das referencias
+    3 - Ver de adicionar codigo no meio do texto
+    4 - Fazer documento com exemplos
 
 
 
