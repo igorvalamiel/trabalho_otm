@@ -25,7 +25,7 @@ SINTOMAS = [
     "hematoma",
 ]
 
-MODELO_OLLAMA = "qwen2.5:7b"  # ou "llama3.1:8b", "gemma2:9b"
+MODELO_OLLAMA = "qwen2.5:3b" #"qwen2.5:7b" ou "llama3.1:8b", "gemma2:9b"
 OLLAMA_URL = "http://localhost:11434/api/chat"
 ARQUIVO_CHECKPOINT = "progresso_parcial.jsonl"
 
